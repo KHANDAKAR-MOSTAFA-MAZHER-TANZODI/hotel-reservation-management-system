@@ -1,0 +1,28 @@
+# depslib dependency file v1.0
+1796063446 source:d:\kabirul\admin.c
+	"hrms.h"
+
+1796063557 d:\kabirul\hrms.h
+	<stdio.h>
+	<string.h>
+	<ctype.h>
+	<conio.h>
+
+1796063516 source:d:\kabirul\auditor.c
+	"hrms.h"
+
+1796063425 source:d:\kabirul\auth.c
+	"hrms.h"
+
+1796063521 source:d:\kabirul\main.c
+	"hrms.h"
+
+1796063527 source:d:\kabirul\manager.c
+	"hrms.h"
+
+1796063536 source:d:\kabirul\receptionist.c
+	"hrms.h"
+
+1796063539 source:d:\kabirul\utils.c
+	"hrms.h"
+
